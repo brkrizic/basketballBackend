@@ -1,0 +1,6 @@
+@BasketballLeagueBackend_HostAddress = http://localhost:5259
+
+GET {{BasketballLeagueBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
